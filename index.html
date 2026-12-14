@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gambit — Chess Club</title>
+<meta name="claude:search" content="Desktop hero section for a chess club website. A glossy black 3D knight drops onto a glowing orange square on a dark reflective chessboard, then the headline and buttons reveal. The camera and a light follow the cursor, and hovering the knight lights up its possible moves.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Playfair+Display:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hero.css">
+<!-- Chess pieces: "A Beautiful Game" (ASWF/MaterialX), CC-BY 4.0, via KhronosGroup glTF-Sample-Assets. See assets/LICENSE-model.md -->
+<script type="importmap">
+{ "imports": {
+  "three": "./vendor/three.module.js",
+  "three/addons/": "./vendor/addons/"
+} }
+</script>
+</head>
+<body>
+<section class="hero" id="hero">
+  <canvas class="stage" id="stage" aria-hidden="true"></canvas>
+  <div class="fx" aria-hidden="true"></div>
+
+  <header class="top reveal" style="--d:0s">
+    <a class="logo" href="#" aria-label="Gambit home">gambit<span>.</span></a>
+    <nav class="nav">
+      <a href="#">The Club</a>
+      <a href="#">Coaching</a>
+      <a href="#">Tournaments</a>
+      <a href="#">Events</a>
+    </nav>
+    <div class="top-right">
+      <a class="link" href="#">Member login</a>
+      <a class="pill pill--solid" href="#">Join the club</a>
+    </div>
+  </header>
+
+  <div class="copy">
+    <p class="eyebrow reveal" style="--d:.05s">Before the first move, the game has already started.</p>
+    <h1 class="title">
+      <span class="line"><span class="reveal-up" style="--d:.15s">Every move</span></span>
+      <span class="line"><span class="reveal-up" style="--d:.27s">is a <em>statement</em>.</span></span>
+    </h1>
+    <p class="sub reveal" style="--d:.45s">A members’ chess club for players who want to think deeper — weekly rated games, coached sessions and rivals who make you better.</p>
+    <div class="cta reveal" style="--d:.58s">
+      <a class="pill pill--ghost" href="#">Book your <b>first game&nbsp;→</b></a>
+      <a class="link link--line" href="#">View schedule</a>
+    </div>
+    <ul class="stats reveal" style="--d:.72s">
+      <li><b>320+</b><span>members</span></li>
+      <li><b>48</b><span>tournaments a year</span></li>
+      <li><b>6</b><span>FIDE-rated coaches</span></li>
+    </ul>
+  </div>
+
+  <svg class="spark" id="spark" viewBox="0 0 40 40" aria-hidden="true">
+    <path d="M20 0C21.2 12.6 27.4 18.8 40 20 27.4 21.2 21.2 27.4 20 40 18.8 27.4 12.6 21.2 0 20 12.6 18.8 18.8 12.6 20 0Z"/>
+  </svg>
+
+  <div class="tag" id="tag" aria-hidden="true"><i></i><span>N · e4</span></div>
+  <div class="hint" id="hint" aria-hidden="true">Hover the knight</div>
+
+  <footer class="bottom reveal" style="--d:.9s">
+    <span>gambit.club</span>
+    <span class="scroll"><i></i>Scroll</span>
+    <span class="tags">Play <em>·</em> Learn <em>·</em> Compete</span>
+  </footer>
+</section>
+
+<script type="module" src="chess.js"></script>
+</body>
+</html>
